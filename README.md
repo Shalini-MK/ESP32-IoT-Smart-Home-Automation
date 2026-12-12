@@ -45,5 +45,9 @@ This project demonstrates an IoT-based smart home automation system using ESP32 
 ## Simulation
 Developed and tested using the Wokwi Simulator.
 
+## Wokwi Simulation
+
+[Click here to view the live simulation](PASTE_YOUR_PROJECT_4_WOKWI_LINK_HERE)
+
 ## Author
 Shalini M K
