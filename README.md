@@ -47,7 +47,7 @@ Developed and tested using the Wokwi Simulator.
 
 ## Wokwi Simulation
 
-[Click here to view the live simulation](PASTE_YOUR_PROJECT_4_WOKWI_LINK_HERE)
+[Click here to view the live simulation](https://wokwi.com/projects/483209114176419841)
 
 ## Author
 Shalini M K
